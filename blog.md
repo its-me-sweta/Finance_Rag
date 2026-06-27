@@ -209,7 +209,7 @@ echo "OPENAI_API_KEY=sk-..." > .env
 streamlit run app.py
 ```
 
-Open [http://localhost:8501](http://localhost:8501), upload a PDF, and start asking questions.
+Open localhost:8501 in your browser, upload a PDF, and start asking questions.
 
 ---
 
@@ -219,7 +219,7 @@ RAG is one of the most practical patterns in applied AI right now. It takes the 
 
 For financial documents specifically, the combination of semantic retrieval + a grounded prompt + source citations makes the system genuinely useful and trustworthy.
 
-The full source code is available on GitHub: [its-me-sweta/Finance_Rag](https://github.com/its-me-sweta/Finance_Rag). Try it on your next earnings report.
+The full source code is available on GitHub (its-me-sweta/Finance_Rag). Try it on your next earnings report.
 
 ---
 

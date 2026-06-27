@@ -36,7 +36,7 @@ User Question → Embedding → Similarity Search → Top 3 Chunks → GPT → A
 ### 1. Clone the repo
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/its-me-sweta/Finance_Rag.git
 cd finance_rag
 ```
 
